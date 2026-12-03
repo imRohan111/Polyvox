@@ -1,0 +1,7 @@
+# robots.txt for Polyvox
+# Allow every crawler to read the whole site.
+User-agent: *
+Allow: /
+
+# Where to find the sitemap
+Sitemap: https://imrohan111.github.io/Polyvox/sitemap.xml
